@@ -1,4 +1,4 @@
-# Real-Time Face Analysis & Recognition (OpenCV + DeepFace)
+# Real-Time Face Analysis (OpenCV + DeepFace)
 
 This project is a real-time face analysis system using a webcam.
 It detects faces, analyzes age group, gender, and emotion, and performs face recognition with persistent memory using DeepFace embeddings.
